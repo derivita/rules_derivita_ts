@@ -20,7 +20,7 @@
     "@types/node": "^17.0.24",
     "@types/source-map-support": "^0.5.3",
     "diff-match-patch": "^1.0.5",
-    "glob": "14.0.6",
+    "glob": "15.0.14",
     "google-closure-compiler": "^20230502.0.0",
     "jasmine": "^4.1.0",
     "source-map": "^0.7.3",
